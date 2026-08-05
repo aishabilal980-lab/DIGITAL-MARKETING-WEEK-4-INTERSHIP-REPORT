@@ -1,0 +1,8 @@
+# DIGITAL-MARKETING-WEEK-4-INTERSHIP-REPORT
+Social-Media-Playbook/
+│
+├── README.md
+├── SOCIAL MEDIA PLAYBOOK.pdf
+├── SOCAIL MEDIA CALENAR.xlsx
+├── GRAPHIC PLACEHOLDER.pdf
+└── Design Assets/
